@@ -62,7 +62,7 @@ dependencies:
   url_launcher: ^6.3.3
 
   # PDF viewer (untuk sertifikat relawan — Linux/Windows/macOS/Android/iOS)
-  pdfrx: ^2.11.0
+  pdfrx: ^3.2.0
 
   # Network image dengan cache & placeholder
   cached_network_image: ^4.0.6
